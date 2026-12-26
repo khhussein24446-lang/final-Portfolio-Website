@@ -1,0 +1,160 @@
+:root{
+    --main-color:orange;
+    --bg-color:blue;
+    --second-color:rgb(7, 38, 11);
+}
+body{
+    color: white;
+    background-color: rgb(11, 35, 44);
+}
+nav{
+    display: flex;
+    position: static;
+    top: 0;
+    z-index: 100;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px calc(5% + 10px);
+    background-color:  rgb(22, 11, 45);
+    border-radius: 30px;
+    border: 1px solid orange;
+}
+h2{
+    color: rgb(250, 128, 83);
+}
+ul{
+    display: flex;
+    gap: 30px;
+}
+a:hover{
+color: aqua;
+}
+.home{
+    height: 20vh;
+background-color:rgb(60, 48, 87) ;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+border-radius: 100px 0px ;
+margin: 10px;
+}
+.home p{
+    color: #a49292;
+} 
+@keyframes pluse{ 50%
+    {transform: scale(1.1);}
+}
+.main-box{
+    padding: 30px;
+    background-color: #2c2a2a;
+    border: 2px solid orange;
+    border-radius: 20px ;
+
+}
+.continer{
+    display: flex;
+    background-color: rgb(22, 11, 45);
+    padding: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    border-radius: 10px;
+    border: 1px solid orange;
+}
+.box{
+    display: flex;
+    width: 150px;
+    height: 100px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(120, 174, 156);
+    border: 1px solid;
+    border-radius: 10px;
+    margin: 20px;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid rgb(83, 69, 41);
+}
+.box:hover{
+    box-shadow:  10px 10px 30px gray;
+    transform: scale(1.05);
+}
+footer{
+    padding: 20px;
+    text-align: center;
+    color: rgb(179, 119, 9);
+    font-size: large;
+    border: 2px solid pink ;
+    border-radius: 20px;
+    background-color:  rgb(22, 11, 45);
+    margin: 10px;
+}
+.skills h2{
+    text-align: center;
+}
+.skill{
+    padding:0 40px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+
+}
+
+.skills ul{
+    display: block;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 200px;
+    margin: auto;
+}
+input,textarea{
+border-radius: 10px;
+border: 1px solid orange;
+text-align: center;
+outline: none;
+}
+input:focus,textarea:focus{
+    border: 3px solid rgb(127, 87, 42);
+    box-shadow: 0 0 10px coral;
+}
+button{
+    background-color: #a49292;
+    border-radius: 10px;
+}
+footer{
+    position: relative;
+}
+footer::before{
+content: " ";
+position: absolute;
+top: 0;
+width: 100vh;
+background-color: blanchedalmond;
+}
+@media (max-width:768px){
+    nav{
+        flex-direction: column;
+    }
+    nav ul{
+        flex-wrap: wrap;
+    }
+}
+.contact h2{
+    text-align: center;
+}
+.back,.front{
+    padding: 60px;
+    border: 1px solid orange;
+    border-radius: 200px 2000px;
+    background-color: #581818;
+font-style: italic;
+}
+.skills h3{
+    color: #a49292;
+}
+i{
+ padding-right: 5px;
+}
